@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Ryan 👋
 
-<!--
-**RyanCharles-IT/RyanCharles-IT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Windows systems administration professional focused on Active Directory, SCCM, PowerShell automation and security hardening.
 
-Here are some ideas to get you started:
+## What you'll find here
+Hands-on home lab projects built on Windows Server and Hyper-V. Each one is documented step by step so it can be rebuilt from scratch.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current projects
+- **Active Directory Home Lab:** Windows Server 2022 domain on Hyper-V (in progress)
+- **STIG Hardening Lab:** DISA STIG GPOs and SCAP compliance scanning (planned)
+
+## Tools I work with
+Active Directory · Group Policy · SCCM/WSUS · VMware · Hyper-V · PowerShell · DNS/DHCP · Cisco ISE · DISA STIG · SCAP
+
+## Currently studying
+Microsoft AZ-802 → CCNA → RHCSA
+
+📫 [LinkedIn](https://www.linkedin.com/in/ryancharles25/)
